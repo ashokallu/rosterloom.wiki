@@ -11,4 +11,4 @@
 **Source**
 
 - [Repository](https://github.com/ashokallu/rosterloom)
-- [Source-only preview](https://github.com/ashokallu/rosterloom/releases/tag/v0.1.0-preview.1)
+- [Source-only previews](https://github.com/ashokallu/rosterloom/releases)
